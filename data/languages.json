@@ -1,0 +1,202 @@
+[
+  {
+    "name": "Python",
+    "slug": "python",
+    "use": "automation, data analysis, scientific computing and AI",
+    "features": "Indentation, comprehensions, generators, modules, dynamic typing",
+    "installation": "Install Python from python.org; run python --version.",
+    "docs": "https://docs.python.org/3/",
+    "example": "name = \"AURIX\"\nfor n in range(3):\n    print(name, n)",
+    "category": "Programming"
+  },
+  {
+    "name": "JavaScript",
+    "slug": "javascript",
+    "use": "browser interactivity, servers and web apps",
+    "features": "Functions as values, prototypes, promises, async/await",
+    "installation": "Use a modern browser and developer tools; Node.js enables server scripts.",
+    "docs": "https://developer.mozilla.org/en-US/docs/Web/JavaScript",
+    "example": "const greet = name => `Hello, ${name}`;\nconsole.log(greet(\"AURIX\"));",
+    "category": "Programming"
+  },
+  {
+    "name": "TypeScript",
+    "slug": "typescript",
+    "use": "type-safe JavaScript applications",
+    "features": "Structural types, interfaces, unions, generics, narrowing",
+    "installation": "Install Node.js and run npm install -D typescript.",
+    "docs": "https://www.typescriptlang.org/docs/",
+    "example": "function greet(name: string): string {\n  return `Hello, ${name}`;\n}",
+    "category": "Programming"
+  },
+  {
+    "name": "Java",
+    "slug": "java",
+    "use": "JVM services, enterprise software and Android",
+    "features": "JVM, classes, interfaces, generics, garbage collection",
+    "installation": "Install a supported JDK; verify java -version.",
+    "docs": "https://dev.java/learn/",
+    "example": "class Main { public static void main(String[] args) {\n System.out.println(\"Hello, AURIX\");\n}}",
+    "category": "Programming"
+  },
+  {
+    "name": "C",
+    "slug": "c",
+    "use": "operating systems, embedded software and low-level tools",
+    "features": "Pointers, structs, headers, manual memory management",
+    "installation": "Install GCC or Clang; compile a .c source file.",
+    "docs": "https://en.cppreference.com/w/c",
+    "example": "#include <stdio.h>\nint main(void) { puts(\"Hello, AURIX\"); return 0; }",
+    "category": "Programming"
+  },
+  {
+    "name": "C++",
+    "slug": "cpp",
+    "use": "performance-sensitive applications and games",
+    "features": "Templates, RAII, STL, smart pointers, move semantics",
+    "installation": "Install GCC, Clang or MSVC; compile a .cpp file.",
+    "docs": "https://en.cppreference.com/w/cpp",
+    "example": "#include <iostream>\nint main() { std::cout << \"Hello, AURIX\"; }",
+    "category": "Programming"
+  },
+  {
+    "name": "C#",
+    "slug": "csharp",
+    "use": ".NET services, desktop software and Unity",
+    "features": "LINQ, async/await, records, generics, .NET runtime",
+    "installation": "Install the .NET SDK; run dotnet new console.",
+    "docs": "https://learn.microsoft.com/en-us/dotnet/csharp/",
+    "example": "Console.WriteLine(\"Hello, AURIX\");",
+    "category": "Programming"
+  },
+  {
+    "name": "PHP",
+    "slug": "php",
+    "use": "server-rendered websites and APIs",
+    "features": "Composer, associative arrays, namespaces, web requests",
+    "installation": "Install PHP and Composer; run php -v.",
+    "docs": "https://www.php.net/manual/en/",
+    "example": "<?php echo \"Hello, AURIX\";",
+    "category": "Programming"
+  },
+  {
+    "name": "Go",
+    "slug": "go",
+    "use": "cloud services, networking and concurrent tools",
+    "features": "Goroutines, channels, interfaces, explicit error returns",
+    "installation": "Install Go from go.dev; run go version.",
+    "docs": "https://go.dev/doc/",
+    "example": "package main\nimport \"fmt\"\nfunc main(){ fmt.Println(\"Hello, AURIX\") }",
+    "category": "Programming"
+  },
+  {
+    "name": "Rust",
+    "slug": "rust",
+    "use": "memory-safe systems and command-line tools",
+    "features": "Ownership, borrowing, traits, enums, Result",
+    "installation": "Install rustup and Cargo from rust-lang.org.",
+    "docs": "https://doc.rust-lang.org/book/",
+    "example": "fn main() { println!(\"Hello, AURIX\"); }",
+    "category": "Programming"
+  },
+  {
+    "name": "Ruby",
+    "slug": "ruby",
+    "use": "web apps, scripting and Rails",
+    "features": "Blocks, modules, mixins, gems, expressive objects",
+    "installation": "Install Ruby and Bundler; run ruby -v.",
+    "docs": "https://www.ruby-lang.org/en/documentation/",
+    "example": "puts \"Hello, AURIX\"",
+    "category": "Programming"
+  },
+  {
+    "name": "Swift",
+    "slug": "swift",
+    "use": "iOS, macOS and Apple platform apps",
+    "features": "Optionals, protocols, structs, concurrency",
+    "installation": "Install Xcode on macOS or Swift toolchains where supported.",
+    "docs": "https://docs.swift.org/swift-book/",
+    "example": "print(\"Hello, AURIX\")",
+    "category": "Programming"
+  },
+  {
+    "name": "Kotlin",
+    "slug": "kotlin",
+    "use": "Android and multiplatform apps",
+    "features": "Null safety, coroutines, extension functions, data classes",
+    "installation": "Install a JDK and Kotlin tooling or Android Studio.",
+    "docs": "https://kotlinlang.org/docs/home.html",
+    "example": "fun main(){ println(\"Hello, AURIX\") }",
+    "category": "Programming"
+  },
+  {
+    "name": "Dart",
+    "slug": "dart",
+    "use": "Flutter apps and cross-platform UI",
+    "features": "Futures, streams, null safety, Flutter integration",
+    "installation": "Install Dart SDK or Flutter SDK.",
+    "docs": "https://dart.dev/guides",
+    "example": "void main(){ print(\"Hello, AURIX\"); }",
+    "category": "Programming"
+  },
+  {
+    "name": "HTML",
+    "slug": "html",
+    "use": "semantic web page structure",
+    "features": "Elements, attributes, forms, semantic landmarks",
+    "installation": "Use any text editor and modern browser.",
+    "docs": "https://developer.mozilla.org/en-US/docs/Web/HTML",
+    "example": "<main><h1>Hello, AURIX</h1></main>",
+    "category": "Markup"
+  },
+  {
+    "name": "CSS",
+    "slug": "css",
+    "use": "web styling and responsive layouts",
+    "features": "Selectors, cascade, specificity, flexbox, grid",
+    "installation": "Use a browser developer tools panel and text editor.",
+    "docs": "https://developer.mozilla.org/en-US/docs/Web/CSS",
+    "example": "main { display: grid; gap: 1rem; color: gold; }",
+    "category": "Markup"
+  },
+  {
+    "name": "SQL",
+    "slug": "sql",
+    "use": "relational data querying and reporting",
+    "features": "SELECT, JOIN, GROUP BY, transactions, indexes",
+    "installation": "Install PostgreSQL or another relational database.",
+    "docs": "https://www.postgresql.org/docs/current/sql.html",
+    "example": "SELECT name FROM learners WHERE active = TRUE;",
+    "category": "Query"
+  },
+  {
+    "name": "R",
+    "slug": "r",
+    "use": "statistical analysis and visualization",
+    "features": "Vectors, data frames, factors, models, ggplot2",
+    "installation": "Install R and optionally RStudio.",
+    "docs": "https://cran.r-project.org/manuals.html",
+    "example": "print(mean(c(2,4,6)))",
+    "category": "Programming"
+  },
+  {
+    "name": "Lua",
+    "slug": "lua",
+    "use": "embedded scripting and game logic",
+    "features": "Tables, metatables, coroutines, lightweight runtime",
+    "installation": "Install Lua interpreter from lua.org.",
+    "docs": "https://www.lua.org/manual/5.4/",
+    "example": "print(\"Hello, AURIX\")",
+    "category": "Programming"
+  },
+  {
+    "name": "Scala",
+    "slug": "scala",
+    "use": "JVM apps and functional data processing",
+    "features": "Case classes, pattern matching, collections, JVM interop",
+    "installation": "Install JDK and Scala CLI or sbt.",
+    "docs": "https://docs.scala-lang.org/",
+    "example": "@main object Main { def main(args: Array[String]): Unit = println(\"Hello, AURIX\") }",
+    "category": "Programming"
+  }
+]

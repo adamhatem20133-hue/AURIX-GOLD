@@ -1,0 +1,226 @@
+[
+  {
+    "name": "NumPy",
+    "language": "Python",
+    "purpose": "Numerical arrays",
+    "install": "pip install numpy",
+    "docs": "https://numpy.org/doc/"
+  },
+  {
+    "name": "Pandas",
+    "language": "Python",
+    "purpose": "Data analysis",
+    "install": "pip install pandas",
+    "docs": "https://pandas.pydata.org/docs/"
+  },
+  {
+    "name": "Matplotlib",
+    "language": "Python",
+    "purpose": "Plotting",
+    "install": "pip install matplotlib",
+    "docs": "https://matplotlib.org/stable/"
+  },
+  {
+    "name": "Requests",
+    "language": "Python",
+    "purpose": "HTTP client",
+    "install": "pip install requests",
+    "docs": "https://requests.readthedocs.io/"
+  },
+  {
+    "name": "Pillow",
+    "language": "Python",
+    "purpose": "Image manipulation",
+    "install": "pip install Pillow",
+    "docs": "https://pillow.readthedocs.io/"
+  },
+  {
+    "name": "Pygame",
+    "language": "Python",
+    "purpose": "Game development",
+    "install": "pip install pygame",
+    "docs": "https://www.pygame.org/docs/"
+  },
+  {
+    "name": "Scikit-learn",
+    "language": "Python",
+    "purpose": "Machine learning",
+    "install": "pip install scikit-learn",
+    "docs": "https://scikit-learn.org/stable/"
+  },
+  {
+    "name": "BeautifulSoup",
+    "language": "Python",
+    "purpose": "HTML parsing",
+    "install": "pip install beautifulsoup4",
+    "docs": "https://www.crummy.com/software/BeautifulSoup/bs4/doc/"
+  },
+  {
+    "name": "React",
+    "language": "JavaScript",
+    "purpose": "UI components",
+    "install": "npm install react react-dom",
+    "docs": "https://react.dev/"
+  },
+  {
+    "name": "Three.js",
+    "language": "JavaScript",
+    "purpose": "3D graphics",
+    "install": "npm install three",
+    "docs": "https://threejs.org/docs/"
+  },
+  {
+    "name": "Axios",
+    "language": "JavaScript",
+    "purpose": "HTTP client",
+    "install": "npm install axios",
+    "docs": "https://axios-http.com/docs/intro"
+  },
+  {
+    "name": "Lodash",
+    "language": "JavaScript",
+    "purpose": "Utilities",
+    "install": "npm install lodash",
+    "docs": "https://lodash.com/docs/"
+  },
+  {
+    "name": "D3.js",
+    "language": "JavaScript",
+    "purpose": "Data visualization",
+    "install": "npm install d3",
+    "docs": "https://d3js.org/"
+  },
+  {
+    "name": "Chart.js",
+    "language": "JavaScript",
+    "purpose": "Charts",
+    "install": "npm install chart.js",
+    "docs": "https://www.chartjs.org/docs/latest/"
+  },
+  {
+    "name": "Zod",
+    "language": "TypeScript",
+    "purpose": "Schema validation",
+    "install": "npm install zod",
+    "docs": "https://zod.dev/"
+  },
+  {
+    "name": "JUnit",
+    "language": "Java",
+    "purpose": "Testing",
+    "install": "Add JUnit dependency",
+    "docs": "https://junit.org/junit5/"
+  },
+  {
+    "name": "Guava",
+    "language": "Java",
+    "purpose": "Utilities",
+    "install": "Add Guava dependency",
+    "docs": "https://github.com/google/guava"
+  },
+  {
+    "name": "Mockito",
+    "language": "Java",
+    "purpose": "Mocking",
+    "install": "Add Mockito dependency",
+    "docs": "https://site.mockito.org/"
+  },
+  {
+    "name": "Jackson",
+    "language": "Java",
+    "purpose": "JSON processing",
+    "install": "Add Jackson dependency",
+    "docs": "https://github.com/FasterXML/jackson"
+  },
+  {
+    "name": "Boost",
+    "language": "C++",
+    "purpose": "General-purpose libraries",
+    "install": "Install Boost",
+    "docs": "https://www.boost.org/doc/"
+  },
+  {
+    "name": "Eigen",
+    "language": "C++",
+    "purpose": "Linear algebra",
+    "install": "Install Eigen",
+    "docs": "https://eigen.tuxfamily.org/"
+  },
+  {
+    "name": "OpenCV",
+    "language": "C++",
+    "purpose": "Computer vision",
+    "install": "Install OpenCV",
+    "docs": "https://docs.opencv.org/"
+  },
+  {
+    "name": "Qt",
+    "language": "C++",
+    "purpose": "Desktop UI",
+    "install": "Install Qt SDK",
+    "docs": "https://doc.qt.io/"
+  },
+  {
+    "name": "Guzzle",
+    "language": "PHP",
+    "purpose": "HTTP client",
+    "install": "composer require guzzlehttp/guzzle",
+    "docs": "https://docs.guzzlephp.org/"
+  },
+  {
+    "name": "PHPUnit",
+    "language": "PHP",
+    "purpose": "Testing",
+    "install": "composer require --dev phpunit/phpunit",
+    "docs": "https://docs.phpunit.de/"
+  },
+  {
+    "name": "Carbon",
+    "language": "PHP",
+    "purpose": "Date/time",
+    "install": "composer require nesbot/carbon",
+    "docs": "https://carbon.nesbot.com/docs/"
+  },
+  {
+    "name": "Gin",
+    "language": "Go",
+    "purpose": "Web APIs",
+    "install": "go get github.com/gin-gonic/gin",
+    "docs": "https://gin-gonic.com/"
+  },
+  {
+    "name": "GORM",
+    "language": "Go",
+    "purpose": "ORM",
+    "install": "go get gorm.io/gorm",
+    "docs": "https://gorm.io/docs/"
+  },
+  {
+    "name": "Cobra",
+    "language": "Go",
+    "purpose": "CLI",
+    "install": "go get github.com/spf13/cobra",
+    "docs": "https://cobra.dev/"
+  },
+  {
+    "name": "Serde",
+    "language": "Rust",
+    "purpose": "Serialization",
+    "install": "cargo add serde",
+    "docs": "https://serde.rs/"
+  },
+  {
+    "name": "Tokio",
+    "language": "Rust",
+    "purpose": "Async runtime",
+    "install": "cargo add tokio",
+    "docs": "https://tokio.rs/"
+  },
+  {
+    "name": "Rayon",
+    "language": "Rust",
+    "purpose": "Parallel iterators",
+    "install": "cargo add rayon",
+    "docs": "https://docs.rs/rayon/"
+  }
+]

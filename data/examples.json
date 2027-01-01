@@ -1,0 +1,122 @@
+[
+  {
+    "language": "Python",
+    "title": "Hello world",
+    "code": "name = \"AURIX\"\nfor n in range(3):\n    print(name, n)",
+    "explanation": "A minimal introductory example."
+  },
+  {
+    "language": "JavaScript",
+    "title": "Hello world",
+    "code": "const greet = name => `Hello, ${name}`;\nconsole.log(greet(\"AURIX\"));",
+    "explanation": "A minimal introductory example."
+  },
+  {
+    "language": "TypeScript",
+    "title": "Hello world",
+    "code": "function greet(name: string): string {\n  return `Hello, ${name}`;\n}",
+    "explanation": "A minimal introductory example."
+  },
+  {
+    "language": "Java",
+    "title": "Hello world",
+    "code": "class Main { public static void main(String[] args) {\n System.out.println(\"Hello, AURIX\");\n}}",
+    "explanation": "A minimal introductory example."
+  },
+  {
+    "language": "C",
+    "title": "Hello world",
+    "code": "#include <stdio.h>\nint main(void) { puts(\"Hello, AURIX\"); return 0; }",
+    "explanation": "A minimal introductory example."
+  },
+  {
+    "language": "C++",
+    "title": "Hello world",
+    "code": "#include <iostream>\nint main() { std::cout << \"Hello, AURIX\"; }",
+    "explanation": "A minimal introductory example."
+  },
+  {
+    "language": "C#",
+    "title": "Hello world",
+    "code": "Console.WriteLine(\"Hello, AURIX\");",
+    "explanation": "A minimal introductory example."
+  },
+  {
+    "language": "PHP",
+    "title": "Hello world",
+    "code": "<?php echo \"Hello, AURIX\";",
+    "explanation": "A minimal introductory example."
+  },
+  {
+    "language": "Go",
+    "title": "Hello world",
+    "code": "package main\nimport \"fmt\"\nfunc main(){ fmt.Println(\"Hello, AURIX\") }",
+    "explanation": "A minimal introductory example."
+  },
+  {
+    "language": "Rust",
+    "title": "Hello world",
+    "code": "fn main() { println!(\"Hello, AURIX\"); }",
+    "explanation": "A minimal introductory example."
+  },
+  {
+    "language": "Ruby",
+    "title": "Hello world",
+    "code": "puts \"Hello, AURIX\"",
+    "explanation": "A minimal introductory example."
+  },
+  {
+    "language": "Swift",
+    "title": "Hello world",
+    "code": "print(\"Hello, AURIX\")",
+    "explanation": "A minimal introductory example."
+  },
+  {
+    "language": "Kotlin",
+    "title": "Hello world",
+    "code": "fun main(){ println(\"Hello, AURIX\") }",
+    "explanation": "A minimal introductory example."
+  },
+  {
+    "language": "Dart",
+    "title": "Hello world",
+    "code": "void main(){ print(\"Hello, AURIX\"); }",
+    "explanation": "A minimal introductory example."
+  },
+  {
+    "language": "HTML",
+    "title": "Hello world",
+    "code": "<main><h1>Hello, AURIX</h1></main>",
+    "explanation": "A minimal introductory example."
+  },
+  {
+    "language": "CSS",
+    "title": "Hello world",
+    "code": "main { display: grid; gap: 1rem; color: gold; }",
+    "explanation": "A minimal introductory example."
+  },
+  {
+    "language": "SQL",
+    "title": "Hello world",
+    "code": "SELECT name FROM learners WHERE active = TRUE;",
+    "explanation": "A minimal introductory example."
+  },
+  {
+    "language": "R",
+    "title": "Hello world",
+    "code": "print(mean(c(2,4,6)))",
+    "explanation": "A minimal introductory example."
+  },
+  {
+    "language": "Lua",
+    "title": "Hello world",
+    "code": "print(\"Hello, AURIX\")",
+    "explanation": "A minimal introductory example."
+  },
+  {
+    "language": "Scala",
+    "title": "Hello world",
+    "code": "@main object Main { def main(args: Array[String]): Unit = println(\"Hello, AURIX\") }",
+    "explanation": "A minimal introductory example."
+  }
+]

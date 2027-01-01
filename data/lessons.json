@@ -1,0 +1,342 @@
+[
+  {
+    "language": "Python",
+    "levels": [
+      "BEGINNER",
+      "FUNDAMENTALS",
+      "INTERMEDIATE",
+      "ADVANCED",
+      "PROFESSIONAL"
+    ],
+    "objectives": [
+      "Understand syntax",
+      "Practice logic",
+      "Build a project",
+      "Test and optimize",
+      "Publish and maintain"
+    ]
+  },
+  {
+    "language": "JavaScript",
+    "levels": [
+      "BEGINNER",
+      "FUNDAMENTALS",
+      "INTERMEDIATE",
+      "ADVANCED",
+      "PROFESSIONAL"
+    ],
+    "objectives": [
+      "Understand syntax",
+      "Practice logic",
+      "Build a project",
+      "Test and optimize",
+      "Publish and maintain"
+    ]
+  },
+  {
+    "language": "TypeScript",
+    "levels": [
+      "BEGINNER",
+      "FUNDAMENTALS",
+      "INTERMEDIATE",
+      "ADVANCED",
+      "PROFESSIONAL"
+    ],
+    "objectives": [
+      "Understand syntax",
+      "Practice logic",
+      "Build a project",
+      "Test and optimize",
+      "Publish and maintain"
+    ]
+  },
+  {
+    "language": "Java",
+    "levels": [
+      "BEGINNER",
+      "FUNDAMENTALS",
+      "INTERMEDIATE",
+      "ADVANCED",
+      "PROFESSIONAL"
+    ],
+    "objectives": [
+      "Understand syntax",
+      "Practice logic",
+      "Build a project",
+      "Test and optimize",
+      "Publish and maintain"
+    ]
+  },
+  {
+    "language": "C",
+    "levels": [
+      "BEGINNER",
+      "FUNDAMENTALS",
+      "INTERMEDIATE",
+      "ADVANCED",
+      "PROFESSIONAL"
+    ],
+    "objectives": [
+      "Understand syntax",
+      "Practice logic",
+      "Build a project",
+      "Test and optimize",
+      "Publish and maintain"
+    ]
+  },
+  {
+    "language": "C++",
+    "levels": [
+      "BEGINNER",
+      "FUNDAMENTALS",
+      "INTERMEDIATE",
+      "ADVANCED",
+      "PROFESSIONAL"
+    ],
+    "objectives": [
+      "Understand syntax",
+      "Practice logic",
+      "Build a project",
+      "Test and optimize",
+      "Publish and maintain"
+    ]
+  },
+  {
+    "language": "C#",
+    "levels": [
+      "BEGINNER",
+      "FUNDAMENTALS",
+      "INTERMEDIATE",
+      "ADVANCED",
+      "PROFESSIONAL"
+    ],
+    "objectives": [
+      "Understand syntax",
+      "Practice logic",
+      "Build a project",
+      "Test and optimize",
+      "Publish and maintain"
+    ]
+  },
+  {
+    "language": "PHP",
+    "levels": [
+      "BEGINNER",
+      "FUNDAMENTALS",
+      "INTERMEDIATE",
+      "ADVANCED",
+      "PROFESSIONAL"
+    ],
+    "objectives": [
+      "Understand syntax",
+      "Practice logic",
+      "Build a project",
+      "Test and optimize",
+      "Publish and maintain"
+    ]
+  },
+  {
+    "language": "Go",
+    "levels": [
+      "BEGINNER",
+      "FUNDAMENTALS",
+      "INTERMEDIATE",
+      "ADVANCED",
+      "PROFESSIONAL"
+    ],
+    "objectives": [
+      "Understand syntax",
+      "Practice logic",
+      "Build a project",
+      "Test and optimize",
+      "Publish and maintain"
+    ]
+  },
+  {
+    "language": "Rust",
+    "levels": [
+      "BEGINNER",
+      "FUNDAMENTALS",
+      "INTERMEDIATE",
+      "ADVANCED",
+      "PROFESSIONAL"
+    ],
+    "objectives": [
+      "Understand syntax",
+      "Practice logic",
+      "Build a project",
+      "Test and optimize",
+      "Publish and maintain"
+    ]
+  },
+  {
+    "language": "Ruby",
+    "levels": [
+      "BEGINNER",
+      "FUNDAMENTALS",
+      "INTERMEDIATE",
+      "ADVANCED",
+      "PROFESSIONAL"
+    ],
+    "objectives": [
+      "Understand syntax",
+      "Practice logic",
+      "Build a project",
+      "Test and optimize",
+      "Publish and maintain"
+    ]
+  },
+  {
+    "language": "Swift",
+    "levels": [
+      "BEGINNER",
+      "FUNDAMENTALS",
+      "INTERMEDIATE",
+      "ADVANCED",
+      "PROFESSIONAL"
+    ],
+    "objectives": [
+      "Understand syntax",
+      "Practice logic",
+      "Build a project",
+      "Test and optimize",
+      "Publish and maintain"
+    ]
+  },
+  {
+    "language": "Kotlin",
+    "levels": [
+      "BEGINNER",
+      "FUNDAMENTALS",
+      "INTERMEDIATE",
+      "ADVANCED",
+      "PROFESSIONAL"
+    ],
+    "objectives": [
+      "Understand syntax",
+      "Practice logic",
+      "Build a project",
+      "Test and optimize",
+      "Publish and maintain"
+    ]
+  },
+  {
+    "language": "Dart",
+    "levels": [
+      "BEGINNER",
+      "FUNDAMENTALS",
+      "INTERMEDIATE",
+      "ADVANCED",
+      "PROFESSIONAL"
+    ],
+    "objectives": [
+      "Understand syntax",
+      "Practice logic",
+      "Build a project",
+      "Test and optimize",
+      "Publish and maintain"
+    ]
+  },
+  {
+    "language": "HTML",
+    "levels": [
+      "BEGINNER",
+      "FUNDAMENTALS",
+      "INTERMEDIATE",
+      "ADVANCED",
+      "PROFESSIONAL"
+    ],
+    "objectives": [
+      "Understand syntax",
+      "Practice logic",
+      "Build a project",
+      "Test and optimize",
+      "Publish and maintain"
+    ]
+  },
+  {
+    "language": "CSS",
+    "levels": [
+      "BEGINNER",
+      "FUNDAMENTALS",
+      "INTERMEDIATE",
+      "ADVANCED",
+      "PROFESSIONAL"
+    ],
+    "objectives": [
+      "Understand syntax",
+      "Practice logic",
+      "Build a project",
+      "Test and optimize",
+      "Publish and maintain"
+    ]
+  },
+  {
+    "language": "SQL",
+    "levels": [
+      "BEGINNER",
+      "FUNDAMENTALS",
+      "INTERMEDIATE",
+      "ADVANCED",
+      "PROFESSIONAL"
+    ],
+    "objectives": [
+      "Understand syntax",
+      "Practice logic",
+      "Build a project",
+      "Test and optimize",
+      "Publish and maintain"
+    ]
+  },
+  {
+    "language": "R",
+    "levels": [
+      "BEGINNER",
+      "FUNDAMENTALS",
+      "INTERMEDIATE",
+      "ADVANCED",
+      "PROFESSIONAL"
+    ],
+    "objectives": [
+      "Understand syntax",
+      "Practice logic",
+      "Build a project",
+      "Test and optimize",
+      "Publish and maintain"
+    ]
+  },
+  {
+    "language": "Lua",
+    "levels": [
+      "BEGINNER",
+      "FUNDAMENTALS",
+      "INTERMEDIATE",
+      "ADVANCED",
+      "PROFESSIONAL"
+    ],
+    "objectives": [
+      "Understand syntax",
+      "Practice logic",
+      "Build a project",
+      "Test and optimize",
+      "Publish and maintain"
+    ]
+  },
+  {
+    "language": "Scala",
+    "levels": [
+      "BEGINNER",
+      "FUNDAMENTALS",
+      "INTERMEDIATE",
+      "ADVANCED",
+      "PROFESSIONAL"
+    ],
+    "objectives": [
+      "Understand syntax",
+      "Practice logic",
+      "Build a project",
+      "Test and optimize",
+      "Publish and maintain"
+    ]
+  }
+]

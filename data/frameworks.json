@@ -1,0 +1,121 @@
+[
+  {
+    "name": "Django",
+    "language": "Python",
+    "purpose": "Full-stack web",
+    "install": "pip install django",
+    "docs": "https://docs.djangoproject.com/"
+  },
+  {
+    "name": "Flask",
+    "language": "Python",
+    "purpose": "Micro web framework",
+    "install": "pip install flask",
+    "docs": "https://flask.palletsprojects.com/"
+  },
+  {
+    "name": "FastAPI",
+    "language": "Python",
+    "purpose": "Typed APIs",
+    "install": "pip install fastapi",
+    "docs": "https://fastapi.tiangolo.com/"
+  },
+  {
+    "name": "Next.js",
+    "language": "JavaScript",
+    "purpose": "Full-stack React",
+    "install": "npx create-next-app@latest",
+    "docs": "https://nextjs.org/docs"
+  },
+  {
+    "name": "Vue",
+    "language": "JavaScript",
+    "purpose": "Progressive UI",
+    "install": "npm create vue@latest",
+    "docs": "https://vuejs.org/guide/"
+  },
+  {
+    "name": "Angular",
+    "language": "TypeScript",
+    "purpose": "Application platform",
+    "install": "npm install -g @angular/cli",
+    "docs": "https://angular.dev/"
+  },
+  {
+    "name": "Express",
+    "language": "JavaScript",
+    "purpose": "Web server",
+    "install": "npm install express",
+    "docs": "https://expressjs.com/"
+  },
+  {
+    "name": "Svelte",
+    "language": "JavaScript",
+    "purpose": "Compiled UI",
+    "install": "npx sv create",
+    "docs": "https://svelte.dev/docs"
+  },
+  {
+    "name": "Laravel",
+    "language": "PHP",
+    "purpose": "Full-stack web",
+    "install": "composer create-project laravel/laravel",
+    "docs": "https://laravel.com/docs"
+  },
+  {
+    "name": "Symfony",
+    "language": "PHP",
+    "purpose": "Web framework",
+    "install": "composer create-project symfony/skeleton",
+    "docs": "https://symfony.com/doc/current/"
+  },
+  {
+    "name": "Spring Boot",
+    "language": "Java",
+    "purpose": "Enterprise services",
+    "install": "Use Spring Initializr",
+    "docs": "https://spring.io/projects/spring-boot"
+  },
+  {
+    "name": "Quarkus",
+    "language": "Java",
+    "purpose": "Cloud-native Java",
+    "install": "Use Quarkus CLI",
+    "docs": "https://quarkus.io/guides/"
+  },
+  {
+    "name": "ASP.NET Core",
+    "language": "C#",
+    "purpose": "Web services",
+    "install": "dotnet new webapi",
+    "docs": "https://learn.microsoft.com/aspnet/core/"
+  },
+  {
+    "name": "Ruby on Rails",
+    "language": "Ruby",
+    "purpose": "Web applications",
+    "install": "gem install rails",
+    "docs": "https://guides.rubyonrails.org/"
+  },
+  {
+    "name": "Gin",
+    "language": "Go",
+    "purpose": "HTTP framework",
+    "install": "go get github.com/gin-gonic/gin",
+    "docs": "https://gin-gonic.com/"
+  },
+  {
+    "name": "Fiber",
+    "language": "Go",
+    "purpose": "Web framework",
+    "install": "go get github.com/gofiber/fiber/v2",
+    "docs": "https://docs.gofiber.io/"
+  },
+  {
+    "name": "Flutter",
+    "language": "Dart",
+    "purpose": "Cross-platform UI",
+    "install": "flutter create my_app",
+    "docs": "https://docs.flutter.dev/"
+  }
+]

@@ -1,0 +1,242 @@
+[
+  {
+    "id": 1,
+    "title": "Reverse text",
+    "level": "Beginner",
+    "problem": "Solve this exercise using JavaScript.",
+    "hint": "Break the problem into smaller steps.",
+    "expected": "xirua"
+  },
+  {
+    "id": 2,
+    "title": "Sum positive values",
+    "level": "Intermediate",
+    "problem": "Solve this exercise using JavaScript.",
+    "hint": "Break the problem into smaller steps.",
+    "expected": "8"
+  },
+  {
+    "id": 3,
+    "title": "Find maximum",
+    "level": "Advanced",
+    "problem": "Solve this exercise using JavaScript.",
+    "hint": "Break the problem into smaller steps.",
+    "expected": "9"
+  },
+  {
+    "id": 4,
+    "title": "Reverse text",
+    "level": "Beginner",
+    "problem": "Solve this exercise using JavaScript.",
+    "hint": "Break the problem into smaller steps.",
+    "expected": "xirua"
+  },
+  {
+    "id": 5,
+    "title": "Sum positive values",
+    "level": "Intermediate",
+    "problem": "Solve this exercise using JavaScript.",
+    "hint": "Break the problem into smaller steps.",
+    "expected": "8"
+  },
+  {
+    "id": 6,
+    "title": "Find maximum",
+    "level": "Advanced",
+    "problem": "Solve this exercise using JavaScript.",
+    "hint": "Break the problem into smaller steps.",
+    "expected": "9"
+  },
+  {
+    "id": 7,
+    "title": "Reverse text",
+    "level": "Beginner",
+    "problem": "Solve this exercise using JavaScript.",
+    "hint": "Break the problem into smaller steps.",
+    "expected": "xirua"
+  },
+  {
+    "id": 8,
+    "title": "Sum positive values",
+    "level": "Intermediate",
+    "problem": "Solve this exercise using JavaScript.",
+    "hint": "Break the problem into smaller steps.",
+    "expected": "8"
+  },
+  {
+    "id": 9,
+    "title": "Find maximum",
+    "level": "Advanced",
+    "problem": "Solve this exercise using JavaScript.",
+    "hint": "Break the problem into smaller steps.",
+    "expected": "9"
+  },
+  {
+    "id": 10,
+    "title": "Reverse text",
+    "level": "Beginner",
+    "problem": "Solve this exercise using JavaScript.",
+    "hint": "Break the problem into smaller steps.",
+    "expected": "xirua"
+  },
+  {
+    "id": 11,
+    "title": "Sum positive values",
+    "level": "Intermediate",
+    "problem": "Solve this exercise using JavaScript.",
+    "hint": "Break the problem into smaller steps.",
+    "expected": "8"
+  },
+  {
+    "id": 12,
+    "title": "Find maximum",
+    "level": "Advanced",
+    "problem": "Solve this exercise using JavaScript.",
+    "hint": "Break the problem into smaller steps.",
+    "expected": "9"
+  },
+  {
+    "id": 13,
+    "title": "Reverse text",
+    "level": "Beginner",
+    "problem": "Solve this exercise using JavaScript.",
+    "hint": "Break the problem into smaller steps.",
+    "expected": "xirua"
+  },
+  {
+    "id": 14,
+    "title": "Sum positive values",
+    "level": "Intermediate",
+    "problem": "Solve this exercise using JavaScript.",
+    "hint": "Break the problem into smaller steps.",
+    "expected": "8"
+  },
+  {
+    "id": 15,
+    "title": "Find maximum",
+    "level": "Advanced",
+    "problem": "Solve this exercise using JavaScript.",
+    "hint": "Break the problem into smaller steps.",
+    "expected": "9"
+  },
+  {
+    "id": 16,
+    "title": "Reverse text",
+    "level": "Beginner",
+    "problem": "Solve this exercise using JavaScript.",
+    "hint": "Break the problem into smaller steps.",
+    "expected": "xirua"
+  },
+  {
+    "id": 17,
+    "title": "Sum positive values",
+    "level": "Intermediate",
+    "problem": "Solve this exercise using JavaScript.",
+    "hint": "Break the problem into smaller steps.",
+    "expected": "8"
+  },
+  {
+    "id": 18,
+    "title": "Find maximum",
+    "level": "Advanced",
+    "problem": "Solve this exercise using JavaScript.",
+    "hint": "Break the problem into smaller steps.",
+    "expected": "9"
+  },
+  {
+    "id": 19,
+    "title": "Reverse text",
+    "level": "Beginner",
+    "problem": "Solve this exercise using JavaScript.",
+    "hint": "Break the problem into smaller steps.",
+    "expected": "xirua"
+  },
+  {
+    "id": 20,
+    "title": "Sum positive values",
+    "level": "Intermediate",
+    "problem": "Solve this exercise using JavaScript.",
+    "hint": "Break the problem into smaller steps.",
+    "expected": "8"
+  },
+  {
+    "id": 21,
+    "title": "Find maximum",
+    "level": "Advanced",
+    "problem": "Solve this exercise using JavaScript.",
+    "hint": "Break the problem into smaller steps.",
+    "expected": "9"
+  },
+  {
+    "id": 22,
+    "title": "Reverse text",
+    "level": "Beginner",
+    "problem": "Solve this exercise using JavaScript.",
+    "hint": "Break the problem into smaller steps.",
+    "expected": "xirua"
+  },
+  {
+    "id": 23,
+    "title": "Sum positive values",
+    "level": "Intermediate",
+    "problem": "Solve this exercise using JavaScript.",
+    "hint": "Break the problem into smaller steps.",
+    "expected": "8"
+  },
+  {
+    "id": 24,
+    "title": "Find maximum",
+    "level": "Advanced",
+    "problem": "Solve this exercise using JavaScript.",
+    "hint": "Break the problem into smaller steps.",
+    "expected": "9"
+  },
+  {
+    "id": 25,
+    "title": "Reverse text",
+    "level": "Beginner",
+    "problem": "Solve this exercise using JavaScript.",
+    "hint": "Break the problem into smaller steps.",
+    "expected": "xirua"
+  },
+  {
+    "id": 26,
+    "title": "Sum positive values",
+    "level": "Intermediate",
+    "problem": "Solve this exercise using JavaScript.",
+    "hint": "Break the problem into smaller steps.",
+    "expected": "8"
+  },
+  {
+    "id": 27,
+    "title": "Find maximum",
+    "level": "Advanced",
+    "problem": "Solve this exercise using JavaScript.",
+    "hint": "Break the problem into smaller steps.",
+    "expected": "9"
+  },
+  {
+    "id": 28,
+    "title": "Reverse text",
+    "level": "Beginner",
+    "problem": "Solve this exercise using JavaScript.",
+    "hint": "Break the problem into smaller steps.",
+    "expected": "xirua"
+  },
+  {
+    "id": 29,
+    "title": "Sum positive values",
+    "level": "Intermediate",
+    "problem": "Solve this exercise using JavaScript.",
+    "hint": "Break the problem into smaller steps.",
+    "expected": "8"
+  },
+  {
+    "id": 30,
+    "title": "Find maximum",
+    "level": "Advanced",
+    "problem": "Solve this exercise using JavaScript.",
+    "hint": "Break the problem into smaller steps.",
+    "expected": "9"
+  }
+]
